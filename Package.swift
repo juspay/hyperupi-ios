@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperUPI",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.2/HyperUPI.zip",
-            checksum: "d2052fff1b23d65e19fff5855880b3c78a200d9fdcf038adddb646e545c7190c"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.3/HyperUPI.zip",
+            checksum: "d587b9416253409b85373ae9d47d76a0a07aa30f58639c5bbfb62f6a0907a1bd"
         )
     ]
 )
